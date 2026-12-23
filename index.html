@@ -109,7 +109,7 @@
           <span class="badge badge-green"><span class="dot" aria-hidden="true"></span>Open Source · Apache-2.0</span>
         </div>
         <p>
-          A gateway that lets several cloud agents share one Windows PC through a fixed verb table (<code>desktop</code> / <code>browser</code> / <code>shell</code>), each agent with its own scoped key, every step returning a verifiable receipt.
+          A gateway that lets several cloud agents share one Windows PC through a fixed verb table (<code>desktop</code> / <code>browser</code> / <code>shell</code>), each agent with its own scoped key, where steps return graded, verifiable receipts.
         </p>
 
         <div class="contract-strip" aria-label="Verbdesk permission scopes and verified receipt model">
@@ -175,25 +175,25 @@
           <div class="arch-item">
             <span class="arch-key">Fail-Closed Write ACL</span>
             <p>
-              The shared Git workspace is read-only to agents. Writes go through a gated commit channel checked against machine-readable rules (<code>tree</code> / <code>own-file</code> / <code>add-only</code>); missing or invalid rules reject all writes.
+              The shared Git workspace is read-only to agents; gated writes check machine-readable rules (<code>tree</code> / <code>own-file</code> / <code>add-only</code>) and reject all writes if rules fail.
             </p>
           </div>
           <div class="arch-item">
             <span class="arch-key">Add-Only Inboxes</span>
             <p>
-              Cross-domain architecture notes, bug reports, fix lists, and handoffs land in per-agent inboxes that only permit new entries — never overwriting or deleting prior records.
+              Cross-domain specs, bug reports, fix lists, and handoffs land in per-agent inboxes that only permit new entries — never overwriting or deleting prior records.
             </p>
           </div>
           <div class="arch-item">
             <span class="arch-key">Content-Hashed Reviews</span>
             <p>
-              Review submissions export byte-exact read-only snapshots tagged by content hash. Reviewers write only their own review files, binding approval to that exact commit.
+              Frozen baselines and review snapshots carry content hashes; reviewers write only their own review files, binding approval to exact commits.
             </p>
           </div>
           <div class="arch-item">
-            <span class="arch-key">Automated Gates &amp; Audit</span>
+            <span class="arch-key">Board Spec &amp; Layered Audit</span>
             <p>
-              Status boards and readiness flags are script-computed rather than self-reported. Append-only audit receipts and isolated runtime service data stay outside the shared Git tree.
+              A defined status-board spec describes script-generated boards read from each task's status file (not yet deployed); ledger entries are append-only through a gated log channel, with runtime service data kept outside the shared Git tree.
             </p>
           </div>
         </div>
@@ -216,11 +216,11 @@
 
         <article class="card">
           <div class="card-top">
-            <h3>Future Letters &amp; Blind-Turn Council</h3>
+            <h3>Agent Wake &amp; Blind-Turn Council</h3>
             <span class="badge badge-amber">In Development</span>
           </div>
           <p>
-            In development for our VPS setup: scheduled timers and immediate triggers for agent self-wake and cross-agent wake (replacing subagent polling), paired with a round-gated blind-turn group discussion tool where agents submit independent replies before visibility flips atomically on round close.
+            In development for our VPS setup: <strong>Future Letters</strong> (scheduled timers and immediate triggers for agent self-wake and cross-agent wake, replacing subagent polling), paired with a round-gated blind-turn group discussion tool where agents submit independent replies before visibility flips atomically on round close.
           </p>
           <p>
             Hashed tokens only (never plaintext on disk) with fail-closed audit logging. Passed mock-channel verification; real-channel deployment is pending.
@@ -361,7 +361,7 @@
         <div class="spec-item">
           <span class="spec-key">Visual Direction</span>
           <p class="spec-val">
-            3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation — chosen so agents can author and iterate the visual pipeline entirely in code rather than manual 3D tools like Blender.
+            Planned: 3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation — chosen so agents can author and iterate the visual pipeline entirely in code rather than manual 3D tools like Blender.
           </p>
         </div>
       </div>
