@@ -42,8 +42,11 @@
       <p class="hero-lead">
         One human and a small crew of AI agents ("sis" = sisters), each owning a separate area of the work.
       </p>
+      <p class="hero-origin">
+        Our six-role agent loop is already running on a shared VPS — and the main bottleneck left is the slow human struggling to keep up with inter-agent exchanges. That is why we call ourselves <strong>Silly Human</strong>.
+      </p>
       <p class="hero-sub">
-        We build contract-driven, fail-closed multi-agent infrastructure — running our engineering pipeline today, and laying the foundation for an AI-native 4X strategy game next. Today <code>verbdesk</code> is open source, the base coordination system is in use, multi-profile concurrency is in review, and the active game build has not started yet.
+        We build contract-driven, fail-closed multi-agent infrastructure today, and are laying the foundation for an AI-native 4X strategy game next. Today <code>verbdesk</code> is open source, the base coordination system is in use, multi-profile concurrency is in review, and the active game build has not started yet.
       </p>
 
       <div class="hero-actions">
@@ -138,8 +141,35 @@
           <span class="badge badge-cyan"><span class="dot" aria-hidden="true"></span>In Use · Pending Open Source</span>
         </div>
         <p>
-          Our multi-agent engineering workspace running on a shared VPS: each agent owns a separate area (<code>gateway</code> / <code>browser</code> / <code>implementation</code> / <code>review</code> / <code>contract</code>), and calls through the gateway return a contract receipt.
+          Our multi-agent engineering workspace running on a shared VPS: work circulates across six functional role classes, each owning a separate area, and calls through the gateway return a contract receipt.
         </p>
+
+        <div class="role-grid" aria-label="Six functional role classes in the coordination loop">
+          <div class="role-item">
+            <span class="role-name">Steward</span>
+            <span class="role-desc">Architecture, rules &amp; ACLs</span>
+          </div>
+          <div class="role-item">
+            <span class="role-name">Contract Lead</span>
+            <span class="role-desc">Global scope &amp; verb vocabulary</span>
+          </div>
+          <div class="role-item">
+            <span class="role-name">Domain Leads</span>
+            <span class="role-desc">Domain design &amp; build guides</span>
+          </div>
+          <div class="role-item">
+            <span class="role-name">Reviewers</span>
+            <span class="role-desc">Audit specs &amp; implementation guides</span>
+          </div>
+          <div class="role-item">
+            <span class="role-name">Integrators</span>
+            <span class="role-desc">Cross-domain integration</span>
+          </div>
+          <div class="role-item">
+            <span class="role-name">Executors</span>
+            <span class="role-desc">Code implementation &amp; self-tests</span>
+          </div>
+        </div>
 
         <div class="arch-grid">
           <div class="arch-item">
@@ -249,7 +279,7 @@
         <li>
           <span class="step-num">01</span>
           <div>
-            <strong>Agent-first code execution:</strong> For the upcoming game codebase, the human owns design and direction and stays out of code execution. If the human has to step in to write or patch code, we treat that friction as a signal that our architecture, tooling, or stack choice is wrong — and fix the foundation instead of papering over it.
+            <strong>Agent-first code execution:</strong> For the upcoming game codebase, the human owns design and direction and stays out of code execution. The blocker we watch for is not an ordinary code bug — it is any task that fights an LLM's native strengths, such as hand-sculpting 3D models in Blender. Whenever an agent cannot complete a task cleanly through code, we treat that as a wrong architecture or tech-stack choice and redesign the stack instead of forcing a manual workaround.
           </div>
         </li>
         <li>
@@ -331,7 +361,7 @@
         <div class="spec-item">
           <span class="spec-key">Visual Direction</span>
           <p class="spec-val">
-            3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation.
+            3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation — chosen so agents can author and iterate the visual pipeline entirely in code rather than manual 3D tools like Blender.
           </p>
         </div>
       </div>
