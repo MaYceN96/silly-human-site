@@ -129,7 +129,7 @@ a:focus-visible {
   border-bottom: none;
   white-space: nowrap;
   font-size: 0.8rem;
-  padding: 4px 0;
+  padding: 8px 0;
 }
 
 .nav a:hover,
@@ -568,6 +568,11 @@ code {
 
   .hero {
     padding: 30px 0 26px;
+  }
+
+  .hero-kicker {
+    font-size: 0.68rem;
+    letter-spacing: 0.04em;
   }
 
   .section {

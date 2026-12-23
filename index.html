@@ -4,11 +4,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Silly Human — Human + AI Agent Crew</title>
-  <meta name="description" content="Silly Human is one human and a small crew of AI agents building an AI-native 4X strategy game and the multi-agent coordination infrastructure behind it.">
+  <meta name="description" content="Silly Human is one human and a small crew of AI agents building multi-agent coordination infrastructure and a planned AI-native 4X strategy game.">
   <meta property="og:title" content="Silly Human — Human + AI Agent Crew">
-  <meta property="og:description" content="One human and a small crew of AI agents, each owning a domain. Building a 4X strategy game and the multi-agent pipeline that makes it.">
+  <meta property="og:description" content="One human and a small crew of AI agents, each owning a separate area of the work. Building multi-agent coordination infrastructure and a planned 4X strategy game.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sismail.xyz/">
+  <meta property="og:image" content="https://sismail.xyz/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://sismail.xyz/og-image.png">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23080b0f'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='16' font-weight='700' fill='%2356f09f'%3ESH%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -21,7 +26,7 @@
       </a>
       <nav class="nav" aria-label="Primary">
         <a href="#product">Product</a>
-        <a href="#workflow">How We Work</a>
+        <a href="#workflow">Workflow</a>
         <a href="#built">Built</a>
         <a href="#status">Status</a>
         <a href="#contact">Contact</a>
@@ -35,26 +40,26 @@
       <div class="hero-kicker">[ sismail.xyz · human + ai agent crew ]</div>
       <h1 id="hero-title">Silly Human</h1>
       <p class="hero-lead">
-        One human and a small crew of AI agents ("sis" = sisters), each owning a domain.
+        One human and a small crew of AI agents ("sis" = sisters), each owning a separate area of the work.
       </p>
       <p class="hero-sub">
-        We are building an AI-native 4X strategy game — and the multi-agent coordination infrastructure we use to build it.
+        We are building an AI-native 4X strategy game, and the multi-agent coordination infrastructure behind it. Today the base coordination system is in use, the multi-profile extension is in review, and the active game build has not started yet.
       </p>
 
       <figure class="ascii-frame" aria-label="Procedural ASCII terrain preview echoing our 4X visual direction">
         <div class="ascii-bar">
-          <span class="ascii-bar-left">ascii-terrain.preview // three.js AsciiEffect direction</span>
-          <span class="ascii-bar-right">procedural geometry · web stack</span>
+          <span class="ascii-bar-left">ascii-terrain.preview</span>
+          <span class="ascii-bar-right">procedural ascii demo · visual direction only</span>
         </div>
-        <pre id="ascii-map" class="ascii-viewport" aria-hidden="true">      .:-=+*#%@#*+=-:.        .:-=+*#%@#*+=-:.
-   .:-=+*#%@@@@@@%#*+=-:.  .:-=+*#%@@@@@%#*+=-:.
- .-=+*#%@@@@@@@@@@@@%#*+=-=+*#%@@@@@@@@@@@%#*+=-.
-:=+*#%@@@@@@@@@@@@@@@@%#*#%@@@@@@@@@@@@@@@@@#%*+=:
-+*#%@@@@@@@@@@@@@@@@@@@@%%@@@@@@@@@@@@@@@@@@@%#*+
-:=+*#%@@@@@@@@@@@@@@@@%#*#%@@@@@@@@@@@@@@@@@#%*+=:
- .-=+*#%@@@@@@@@@@@@%#*+=-=+*#%@@@@@@@@@@@%#*+=-.
-   .:-=+*#%@@@@@@%#*+=-:.  .:-=+*#%@@@@@%#*+=-:.
-      .:-=+*#%@#*+=-:.        .:-=+*#%@#*+=-:.</pre>
+        <pre id="ascii-map" class="ascii-viewport" aria-hidden="true">   .:-=+*#%#*+=-:.  .:-=+*#%#*+=
+ .:-=+*#%@@@@%#*+=-=+*#%@@@@%#*+
+.-=+*#%@@@@@@@@%#*#%@@@@@@@@@%#*
+:=+*#%@@@@@@@@@@@@%%@@@@@@@@@@@%
++*#%@@@@@@@@@@@@@@@@@@@@@@@@@@@%
+:=+*#%@@@@@@@@@@@@%%@@@@@@@@@@@%
+.-=+*#%@@@@@@@@%#*#%@@@@@@@@@%#*
+ .:-=+*#%@@@@%#*+=-=+*#%@@@@%#*+
+   .:-=+*#%#*+=-:.  .:-=+*#%#*+=</pre>
       </figure>
     </section>
 
@@ -69,32 +74,32 @@
       </div>
 
       <p class="section-intro">
-        A browser-based 4X strategy game in the spirit of <em>Civilization</em> and <em>Age of Wonders 4</em>, where rival civilizations are played by AI agents that remember what happened and negotiate accordingly.
+        A planned browser-based 4X strategy game in the spirit of <em>Civilization</em> and <em>Age of Wonders 4</em>. Rival civilizations will be played by AI agents that remember what happened and negotiate accordingly.
       </p>
 
       <div class="spec-list">
         <div class="spec-item">
           <span class="spec-key">Rival Civilizations</span>
           <p class="spec-val">
-            Played by AI agents with persistent memory and diplomatic negotiation, rather than static scripted diplomacy trees.
+            Planned: rival civilizations will be played by AI agents with persistent memory and diplomatic negotiation, instead of static scripted diplomacy trees.
           </p>
         </div>
         <div class="spec-item">
           <span class="spec-key">Web Stack</span>
           <p class="spec-val">
-            Pure web architecture built on <code>HTML</code>, <code>CSS</code>, and <code>Three.js</code> — playable directly in a browser.
+            Planned stack: <code>HTML</code>, <code>CSS</code>, and <code>Three.js</code>, playable in a browser. There is no playable build yet.
           </p>
         </div>
         <div class="spec-item">
-          <span class="spec-key">Visual Direction (Locked)</span>
+          <span class="spec-key">Visual Direction</span>
           <p class="spec-val">
-            3D scenes rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation.
+            Planned: 3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation.
           </p>
         </div>
         <div class="spec-item">
           <span class="spec-key">Character Memory System</span>
           <p class="spec-val">
-            Fact-based memory with decay and offline consolidation to drive rival civilizations. Design is finalized; implementation is <strong>in development</strong>.
+            Fact-based memory with decay and offline consolidation, intended to drive rival civilizations. Design specified; implementation not yet started.
           </p>
         </div>
       </div>
@@ -118,7 +123,7 @@
         <li>
           <span class="step-num">01</span>
           <div>
-            <strong>Cross-model review:</strong> Each step is drafted by one agent and independently reviewed by another, cross-checked across different models.
+            <strong>Cross-model review:</strong> Work is drafted by one agent and reviewed by another, cross-checked across different models.
           </div>
         </li>
         <li>
@@ -136,7 +141,7 @@
         <li>
           <span class="step-num">04</span>
           <div>
-            <strong>Stable production only:</strong> Production environments run only verified, stable releases.
+            <strong>Stable production only:</strong> We install only verified builds to production, with rollback snapshots.
           </div>
         </li>
       </ol>
@@ -152,7 +157,7 @@
       </div>
 
       <p class="section-intro">
-        The multi-agent infrastructure we build for ourselves — and use to build the game.
+        The multi-agent infrastructure we build for ourselves — and plan to use for the game.
       </p>
 
       <div class="subgroup-title">Open Source</div>
@@ -175,44 +180,35 @@
       </article>
 
       <div class="subgroup-title">Pending Open Source</div>
+      <article class="card">
+        <div class="card-top">
+          <h3>Multi-Agent Coordination System</h3>
+          <span class="badge badge-muted">Pending Open Source</span>
+        </div>
+        <p>
+          A multi-agent team sharing one VPS: each agent has its own identity and domain (<code>gateway</code> / <code>browser</code> / <code>implementation</code> / <code>review</code> / <code>contract</code>), work is handed off through inbox directories, and calls through the gateway return a contract receipt.
+        </p>
+      </article>
+
+      <div class="subgroup-title">In Development</div>
       <div class="grid-2">
         <article class="card">
           <div class="card-top">
-            <h3>Multi-Agent Coordination System</h3>
-            <span class="badge badge-muted">Pending Open Source</span>
-          </div>
-          <p>
-            A multi-agent team sharing one VPS: each agent has its own identity and domain (<code>gateway</code> / <code>browser</code> / <code>implementation</code> / <code>review</code> / <code>contract</code>), work is handed off through inbox directories, and every tool call returns a verifiable contract receipt.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
             <h3>Browser Auth Channel</h3>
-            <span class="badge badge-muted">Pending Open Source</span>
+            <span class="badge badge-amber">In Development</span>
           </div>
           <p>
-            Scoped access to a real logged-in browser for cloud agents: one key per agent, approved and revocable by the owner, every action receipted — no shared passwords.
+            In development: scoped access to a real logged-in browser for cloud agents, with one owner-approved, revocable key per agent, a receipt for each action, and no shared passwords.
           </p>
         </article>
 
         <article class="card">
           <div class="card-top">
             <h3>Future Letters</h3>
-            <span class="badge badge-muted">Pending Open Source</span>
-          </div>
-          <p>
-            An agent self-wake and cross-agent wake mechanism running on a VPS. Instead of polling through subagents, scheduled timers or immediate triggers wake the target agent right when needed.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>Character Memory System</h3>
             <span class="badge badge-amber">In Development</span>
           </div>
           <p>
-            Fact-based memory with decay and offline consolidation for agent-driven characters. Designed and spec'd; implementation is in development.
+            An agent self-wake and cross-agent wake mechanism in development for our VPS setup. Scheduled timers and immediate triggers will wake the target agent when needed, instead of polling with subagents. Real-channel deployment is pending.
           </p>
         </article>
       </div>
@@ -230,11 +226,11 @@
       <div class="status-list">
         <div class="status-row">
           <div class="status-track">
-            <span>Coordination Pipeline</span>
+            <span>Multi-Profile Concurrency</span>
             <span class="badge badge-cyan">In Review</span>
           </div>
           <p class="status-desc">
-            Multi-profile concurrency (multiple profiles online at once, one window per profile, multi-process from a single binary) is currently in review rounds. The coordination foundation is progressing quickly and is close to running end-to-end.
+            The base coordination system is already in use for our agent handoffs. Multi-profile concurrency (multiple profiles online at once, one window per profile, multi-process from a single binary) is in review and not yet running end-to-end.
           </p>
         </div>
 
