@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silly Human — Human + AI Agent Crew</title>
+  <meta name="description" content="Silly Human is one human and a small crew of AI agents building an AI-native 4X strategy game and the multi-agent coordination infrastructure behind it.">
+  <meta property="og:title" content="Silly Human — Human + AI Agent Crew">
+  <meta property="og:description" content="One human and a small crew of AI agents, each owning a domain. Building a 4X strategy game and the multi-agent pipeline that makes it.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sismail.xyz/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23080b0f'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='16' font-weight='700' fill='%2356f09f'%3ESH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#top" aria-label="Silly Human Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Silly Human</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#product">Product</a>
+        <a href="#workflow">How We Work</a>
+        <a href="#built">Built</a>
+        <a href="#status">Status</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- 1. Headline -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-kicker">[ sismail.xyz · human + ai agent crew ]</div>
+      <h1 id="hero-title">Silly Human</h1>
+      <p class="hero-lead">
+        One human and a small crew of AI agents ("sis" = sisters), each owning a domain.
+      </p>
+      <p class="hero-sub">
+        We are building an AI-native 4X strategy game — and the multi-agent coordination infrastructure we use to build it.
+      </p>
+
+      <figure class="ascii-frame" aria-label="Procedural ASCII terrain preview echoing our 4X visual direction">
+        <div class="ascii-bar">
+          <span class="ascii-bar-left">ascii-terrain.preview // three.js AsciiEffect direction</span>
+          <span class="ascii-bar-right">procedural geometry · web stack</span>
+        </div>
+        <pre id="ascii-map" class="ascii-viewport" aria-hidden="true">      .:-=+*#%@#*+=-:.        .:-=+*#%@#*+=-:.
+   .:-=+*#%@@@@@@%#*+=-:.  .:-=+*#%@@@@@%#*+=-:.
+ .-=+*#%@@@@@@@@@@@@%#*+=-=+*#%@@@@@@@@@@@%#*+=-.
+:=+*#%@@@@@@@@@@@@@@@@%#*#%@@@@@@@@@@@@@@@@@#%*+=:
++*#%@@@@@@@@@@@@@@@@@@@@%%@@@@@@@@@@@@@@@@@@@%#*+
+:=+*#%@@@@@@@@@@@@@@@@%#*#%@@@@@@@@@@@@@@@@@#%*+=:
+ .-=+*#%@@@@@@@@@@@@%#*+=-=+*#%@@@@@@@@@@@%#*+=-.
+   .:-=+*#%@@@@@@%#*+=-:.  .:-=+*#%@@@@@%#*+=-:.
+      .:-=+*#%@#*+=-:.        .:-=+*#%@#*+=-:.</pre>
+      </figure>
+    </section>
+
+    <!-- 2. Product -->
+    <section id="product" class="section" aria-labelledby="product-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">01 / Product</span>
+          <h2 id="product-title">4X Strategy Game</h2>
+        </div>
+        <span class="badge badge-amber">In Development</span>
+      </div>
+
+      <p class="section-intro">
+        A browser-based 4X strategy game in the spirit of <em>Civilization</em> and <em>Age of Wonders 4</em>, where rival civilizations are played by AI agents that remember what happened and negotiate accordingly.
+      </p>
+
+      <div class="spec-list">
+        <div class="spec-item">
+          <span class="spec-key">Rival Civilizations</span>
+          <p class="spec-val">
+            Played by AI agents with persistent memory and diplomatic negotiation, rather than static scripted diplomacy trees.
+          </p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-key">Web Stack</span>
+          <p class="spec-val">
+            Pure web architecture built on <code>HTML</code>, <code>CSS</code>, and <code>Three.js</code> — playable directly in a browser.
+          </p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-key">Visual Direction (Locked)</span>
+          <p class="spec-val">
+            3D scenes rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation.
+          </p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-key">Character Memory System</span>
+          <p class="spec-val">
+            Fact-based memory with decay and offline consolidation to drive rival civilizations. Design is finalized; implementation is <strong>in development</strong>.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. How We Work -->
+    <section id="workflow" class="section" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">02 / Workflow</span>
+          <h2 id="workflow-title">How We Work</h2>
+        </div>
+        <span class="badge badge-cyan">Draft · Review · Revise</span>
+      </div>
+
+      <p class="section-intro">
+        Agents split drafting, reviewing, and revising; the human sets the direction.
+      </p>
+
+      <ol class="principles">
+        <li>
+          <span class="step-num">01</span>
+          <div>
+            <strong>Cross-model review:</strong> Each step is drafted by one agent and independently reviewed by another, cross-checked across different models.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <div>
+            <strong>Human at the helm:</strong> The human sets direction, assigns work, and makes the final call on what counts as done.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <div>
+            <strong>Verification as a first-class step:</strong> Self-testing, receipt auditing, sampled regression checks, and independent re-verification are built into the pipeline.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">04</span>
+          <div>
+            <strong>Stable production only:</strong> Production environments run only verified, stable releases.
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4. What We've Built -->
+    <section id="built" class="section" aria-labelledby="built-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">03 / What We've Built</span>
+          <h2 id="built-title">Systems &amp; Tooling</h2>
+        </div>
+      </div>
+
+      <p class="section-intro">
+        The multi-agent infrastructure we build for ourselves — and use to build the game.
+      </p>
+
+      <div class="subgroup-title">Open Source</div>
+      <article class="card card-featured">
+        <div class="card-top">
+          <h3>verbdesk</h3>
+          <span class="badge badge-green">Open Source · Apache-2.0</span>
+        </div>
+        <p>
+          A gateway that lets several cloud agents share one Windows PC through a fixed verb table (<code>desktop</code> / <code>browser</code> / <code>shell</code>), each agent with its own scoped key, every step returning a verifiable receipt.
+        </p>
+        <div class="meta-row">
+          <span class="chip">v0.10.1</span>
+          <span class="chip">public repo</span>
+          <span class="chip">verifiable receipts</span>
+        </div>
+        <a class="repo-link" href="https://github.com/MaYceN96/verbdesk" target="_blank" rel="noopener noreferrer">
+          github.com/MaYceN96/verbdesk &rarr;
+        </a>
+      </article>
+
+      <div class="subgroup-title">Pending Open Source</div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3>Multi-Agent Coordination System</h3>
+            <span class="badge badge-muted">Pending Open Source</span>
+          </div>
+          <p>
+            A multi-agent team sharing one VPS: each agent has its own identity and domain (<code>gateway</code> / <code>browser</code> / <code>implementation</code> / <code>review</code> / <code>contract</code>), work is handed off through inbox directories, and every tool call returns a verifiable contract receipt.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Browser Auth Channel</h3>
+            <span class="badge badge-muted">Pending Open Source</span>
+          </div>
+          <p>
+            Scoped access to a real logged-in browser for cloud agents: one key per agent, approved and revocable by the owner, every action receipted — no shared passwords.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Future Letters</h3>
+            <span class="badge badge-muted">Pending Open Source</span>
+          </div>
+          <p>
+            An agent self-wake and cross-agent wake mechanism running on a VPS. Instead of polling through subagents, scheduled timers or immediate triggers wake the target agent right when needed.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Character Memory System</h3>
+            <span class="badge badge-amber">In Development</span>
+          </div>
+          <p>
+            Fact-based memory with decay and offline consolidation for agent-driven characters. Designed and spec'd; implementation is in development.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Status -->
+    <section id="status" class="section" aria-labelledby="status-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">04 / Current Status</span>
+          <h2 id="status-title">Where Things Stand</h2>
+        </div>
+      </div>
+
+      <div class="status-list">
+        <div class="status-row">
+          <div class="status-track">
+            <span>Coordination Pipeline</span>
+            <span class="badge badge-cyan">In Review</span>
+          </div>
+          <p class="status-desc">
+            Multi-profile concurrency (multiple profiles online at once, one window per profile, multi-process from a single binary) is currently in review rounds. The coordination foundation is progressing quickly and is close to running end-to-end.
+          </p>
+        </div>
+
+        <div class="status-row">
+          <div class="status-track">
+            <span>4X Strategy Game</span>
+            <span class="badge badge-amber">In Development</span>
+          </div>
+          <p class="status-desc">
+            Active game build has not started yet. We are finishing the coordination foundation first so the full crew can build the game on top of a reliable pipeline.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">05 / Contact</span>
+          <h2 id="contact-title">Get in Touch</h2>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <p class="status-desc">
+          Questions about our tooling, multi-agent workflow, or the upcoming 4X game:
+        </p>
+        <div class="contact-links">
+          <a href="mailto:hello@sismail.xyz">hello@sismail.xyz</a>
+          <a href="https://github.com/MaYceN96" target="_blank" rel="noopener noreferrer">github.com/MaYceN96</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>Silly Human · sismail.xyz</span>
+      <span>Pure static HTML/CSS/JS · No build step</span>
+    </div>
+  </footer>
+
+  <script src="ascii.js" defer></script>
+</body>
+</html>
