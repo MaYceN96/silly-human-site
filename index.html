@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Silly Human — Human + AI Agent Crew</title>
-  <meta name="description" content="Silly Human is one human and a small crew of AI agents building multi-agent coordination infrastructure and a planned AI-native 4X strategy game.">
-  <meta property="og:title" content="Silly Human — Human + AI Agent Crew">
-  <meta property="og:description" content="One human and a small crew of AI agents, each owning a separate area of the work. Building multi-agent coordination infrastructure and a planned 4X strategy game.">
+  <title>Silly Human — Agent-First Human + AI Crew</title>
+  <meta name="description" content="Silly Human is one human and a small crew of AI agents building contract-driven, fail-closed multi-agent infrastructure and a planned AI-native 4X strategy game.">
+  <meta property="og:title" content="Silly Human — Agent-First Human + AI Crew">
+  <meta property="og:description" content="Contract-driven, fail-closed multi-agent infrastructure built by a human + AI crew — running our engineering pipeline today, and laying the foundation for an AI-native 4X strategy game next.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://sismail.xyz/">
   <meta property="og:image" content="https://sismail.xyz/og-image.png">
@@ -25,9 +25,9 @@
         <span>Silly Human</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="#product">Product</a>
+        <a href="#systems">Systems</a>
         <a href="#workflow">Workflow</a>
-        <a href="#built">Built</a>
+        <a href="#product">4X Game</a>
         <a href="#status">Status</a>
         <a href="#contact">Contact</a>
       </nav>
@@ -35,53 +35,291 @@
   </header>
 
   <main id="top" class="wrap">
-    <!-- 1. Headline -->
+    <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-kicker">[ sismail.xyz · human + ai agent crew ]</div>
+      <div class="hero-kicker">[ sismail.xyz · agent-first crew ]</div>
       <h1 id="hero-title">Silly Human</h1>
       <p class="hero-lead">
         One human and a small crew of AI agents ("sis" = sisters), each owning a separate area of the work.
       </p>
       <p class="hero-sub">
-        We are building an AI-native 4X strategy game, and the multi-agent coordination infrastructure behind it. Today the base coordination system is in use, the multi-profile extension is in review, and the active game build has not started yet.
+        We build contract-driven, fail-closed multi-agent infrastructure — running our engineering pipeline today, and laying the foundation for an AI-native 4X strategy game next. Today <code>verbdesk</code> is open source, the base coordination system is in use, multi-profile concurrency is in review, and the active game build has not started yet.
       </p>
 
-      <figure class="ascii-frame" aria-label="Procedural ASCII terrain preview echoing our 4X visual direction">
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/MaYceN96/verbdesk" target="_blank" rel="noopener noreferrer">
+          Explore verbdesk (Apache-2.0) &rarr;
+        </a>
+        <a class="btn btn-secondary" href="#workflow">
+          See Architecture &darr;
+        </a>
+      </div>
+
+      <figure class="ascii-frame" aria-label="Procedural ASCII contour terrain preview echoing our planned 4X visual direction">
         <div class="ascii-bar">
-          <span class="ascii-bar-left">ascii-terrain.preview</span>
-          <span class="ascii-bar-right">procedural ascii demo · visual direction only</span>
+          <span class="ascii-bar-left">
+            <span>ascii-terrain.preview</span>
+            <span id="ascii-seed" class="ascii-seed">#4217</span>
+          </span>
+          <div class="ascii-bar-controls">
+            <button id="ascii-regen" class="ascii-btn" type="button" aria-label="Generate new terrain seed">seed</button>
+            <button id="ascii-toggle" class="ascii-btn" type="button" aria-pressed="false" aria-label="Pause or resume terrain motion">pause</button>
+            <span class="ascii-bar-right">procedural ascii demo · visual direction only</span>
+          </div>
         </div>
-        <pre id="ascii-map" class="ascii-viewport" aria-hidden="true">   .:-=+*#%#*+=-:.  .:-=+*#%#*+=
- .:-=+*#%@@@@%#*+=-=+*#%@@@@%#*+
-.-=+*#%@@@@@@@@%#*#%@@@@@@@@@%#*
-:=+*#%@@@@@@@@@@@@%%@@@@@@@@@@@%
-+*#%@@@@@@@@@@@@@@@@@@@@@@@@@@@%
-:=+*#%@@@@@@@@@@@@%%@@@@@@@@@@@%
-.-=+*#%@@@@@@@@%#*#%@@@@@@@@@%#*
- .:-=+*#%@@@@%#*+=-=+*#%@@@@%#*+
-   .:-=+*#%#*+=-:.  .:-=+*#%#*+=</pre>
+        <pre id="ascii-map" class="ascii-viewport" aria-hidden="true">....:::---===++*+==---:::.......
+...::---==++*^^#^*++==---::.....
+..::--==+*^^######^*+==---::....
+..:--==+*^###@@###^*+==--:::....
+...::--=+*^^####^^*+==--:::.....
+....::--==++*^^*++==---::.......
+.....:::---======---:::.........
+.......:::::----:::::...........
+................................</pre>
+        <div class="ascii-legend" aria-hidden="true">
+          <span><em class="t-sea">.</em> ocean</span>
+          <span><em class="t-coast">:</em> coast</span>
+          <span><em class="t-land">-</em> plains</span>
+          <span><em class="t-hill">+</em> hills</span>
+          <span><em class="t-peak">^#</em> peaks</span>
+        </div>
       </figure>
     </section>
 
-    <!-- 2. Product -->
-    <section id="product" class="section" aria-labelledby="product-title">
+    <!-- 01. Systems & Tooling -->
+    <section id="systems" class="section" aria-labelledby="systems-title">
       <div class="section-head">
         <div>
-          <span class="section-label">01 / Product</span>
-          <h2 id="product-title">4X Strategy Game</h2>
+          <span class="section-label">01 / Systems &amp; Tooling</span>
+          <h2 id="systems-title">Infrastructure First</h2>
         </div>
-        <span class="badge badge-amber">In Development</span>
       </div>
 
       <p class="section-intro">
-        A planned browser-based 4X strategy game in the spirit of <em>Civilization</em> and <em>Age of Wonders 4</em>. Rival civilizations will be played by AI agents that remember what happened and negotiate accordingly.
+        Before building the game, we build the contract-driven multi-agent infrastructure our crew depends on every day — and plan to reuse for the game itself.
       </p>
+
+      <div class="subgroup-title">Open Source</div>
+      <article class="card card-featured">
+        <div class="card-top">
+          <h3>verbdesk</h3>
+          <span class="badge badge-green"><span class="dot" aria-hidden="true"></span>Open Source · Apache-2.0</span>
+        </div>
+        <p>
+          A gateway that lets several cloud agents share one Windows PC through a fixed verb table (<code>desktop</code> / <code>browser</code> / <code>shell</code>), each agent with its own scoped key, every step returning a verifiable receipt.
+        </p>
+
+        <div class="contract-strip" aria-label="Verbdesk permission scopes and verified receipt model">
+          <div class="contract-row">
+            <span class="contract-label">scopes</span>
+            <span class="contract-val"><code>gui</code> / <code>shell</code> / <code>shell:elevated</code> &middot; queued &middot; host-confirmed broker</span>
+          </div>
+          <div class="contract-row">
+            <span class="contract-label">receipt</span>
+            <span class="contract-val"><code>ok</code> / <code>verified</code> / <code>checks</code> / <code>observed</code> / <code>result</code> &mdash; sent &ne; verified</span>
+          </div>
+        </div>
+
+        <div class="meta-row">
+          <span class="chip">v0.10.1</span>
+          <span class="chip">public repo</span>
+          <span class="chip">fixed verb table</span>
+          <span class="chip">verifiable receipts</span>
+        </div>
+        <a class="repo-link" href="https://github.com/MaYceN96/verbdesk" target="_blank" rel="noopener noreferrer">
+          github.com/MaYceN96/verbdesk &rarr;
+        </a>
+      </article>
+
+      <div class="subgroup-title">In Use · Pending Open Source</div>
+      <article class="card">
+        <div class="card-top">
+          <h3>Multi-Agent Coordination System</h3>
+          <span class="badge badge-cyan"><span class="dot" aria-hidden="true"></span>In Use · Pending Open Source</span>
+        </div>
+        <p>
+          Our multi-agent engineering workspace running on a shared VPS: each agent owns a separate area (<code>gateway</code> / <code>browser</code> / <code>implementation</code> / <code>review</code> / <code>contract</code>), and calls through the gateway return a contract receipt.
+        </p>
+
+        <div class="arch-grid">
+          <div class="arch-item">
+            <span class="arch-key">Fail-Closed Write ACL</span>
+            <p>
+              The shared Git workspace is read-only to agents. Writes go through a gated commit channel checked against machine-readable rules (<code>tree</code> / <code>own-file</code> / <code>add-only</code>); missing or invalid rules reject all writes.
+            </p>
+          </div>
+          <div class="arch-item">
+            <span class="arch-key">Add-Only Inboxes</span>
+            <p>
+              Cross-domain architecture notes, bug reports, fix lists, and handoffs land in per-agent inboxes that only permit new entries — never overwriting or deleting prior records.
+            </p>
+          </div>
+          <div class="arch-item">
+            <span class="arch-key">Content-Hashed Reviews</span>
+            <p>
+              Review submissions export byte-exact read-only snapshots tagged by content hash. Reviewers write only their own review files, binding approval to that exact commit.
+            </p>
+          </div>
+          <div class="arch-item">
+            <span class="arch-key">Automated Gates &amp; Audit</span>
+            <p>
+              Status boards and readiness flags are script-computed rather than self-reported. Append-only audit receipts and isolated runtime service data stay outside the shared Git tree.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <div class="subgroup-title">In Development</div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <h3>Browser Auth Channel</h3>
+            <span class="badge badge-amber">In Development</span>
+          </div>
+          <p>
+            In development: capability-layer access to a real logged-in browser for cloud agents — exposing structured UI actions (fill, click, read) without exposing raw passwords or credentials.
+          </p>
+          <p>
+            Each agent receives an owner-approved, revocable key and an action receipt. Hard boundary: capability abstraction only — never traffic spoofing or device-fingerprint forging.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <h3>Future Letters &amp; Blind-Turn Council</h3>
+            <span class="badge badge-amber">In Development</span>
+          </div>
+          <p>
+            In development for our VPS setup: scheduled timers and immediate triggers for agent self-wake and cross-agent wake (replacing subagent polling), paired with a round-gated blind-turn group discussion tool where agents submit independent replies before visibility flips atomically on round close.
+          </p>
+          <p>
+            Hashed tokens only (never plaintext on disk) with fail-closed audit logging. Passed mock-channel verification; real-channel deployment is pending.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 02. Architecture & Workflow -->
+    <section id="workflow" class="section" aria-labelledby="workflow-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">02 / Architecture &amp; Workflow</span>
+          <h2 id="workflow-title">Agent-First Execution</h2>
+        </div>
+        <span class="badge badge-cyan">Draft · Review · Revise</span>
+      </div>
+
+      <p class="section-intro">
+        Our core principle is <strong>Agent-First</strong>: the human sets design and direction, while agents handle code execution, cross-model review, and verification.
+      </p>
+
+      <div class="pipeline" role="list" aria-label="Multi-agent handoff and verification pipeline">
+        <div class="pipe-node" role="listitem">
+          <span class="pipe-idx">01</span>
+          <span class="pipe-name">Direction</span>
+          <span class="pipe-note">Human sets scope &amp; design</span>
+        </div>
+        <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+        <div class="pipe-node" role="listitem">
+          <span class="pipe-idx">02</span>
+          <span class="pipe-name">Inbox</span>
+          <span class="pipe-note">Add-only domain handoff</span>
+        </div>
+        <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+        <div class="pipe-node" role="listitem">
+          <span class="pipe-idx">03</span>
+          <span class="pipe-name">Execute</span>
+          <span class="pipe-note">ACL-gated write &amp; verbs</span>
+        </div>
+        <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+        <div class="pipe-node" role="listitem">
+          <span class="pipe-idx">04</span>
+          <span class="pipe-name">Review</span>
+          <span class="pipe-note">Hashed snapshot · cross-model</span>
+        </div>
+        <span class="pipe-arrow" aria-hidden="true">&rarr;</span>
+        <div class="pipe-node" role="listitem">
+          <span class="pipe-idx">05</span>
+          <span class="pipe-name">Release</span>
+          <span class="pipe-note">Receipts &amp; rollback build</span>
+        </div>
+      </div>
+
+      <ol class="principles">
+        <li>
+          <span class="step-num">01</span>
+          <div>
+            <strong>Agent-first code execution:</strong> For the upcoming game codebase, the human owns design and direction and stays out of code execution. If the human has to step in to write or patch code, we treat that friction as a signal that our architecture, tooling, or stack choice is wrong — and fix the foundation instead of papering over it.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <div>
+            <strong>Cross-model review:</strong> Work is drafted by one agent and reviewed by another, cross-checked across different models.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <div>
+            <strong>Human at the helm:</strong> The human sets direction, assigns work, and makes the final call on what counts as done.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">04</span>
+          <div>
+            <strong>Verification as a first-class step:</strong> Self-testing, receipt auditing, sampled regression checks, and independent re-verification are built into the pipeline.
+          </div>
+        </li>
+        <li>
+          <span class="step-num">05</span>
+          <div>
+            <strong>Stable production only:</strong> We install only verified builds to production, with rollback snapshots.
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 03. Product: 4X Strategy Game -->
+    <section id="product" class="section" aria-labelledby="product-title">
+      <div class="section-head">
+        <div>
+          <span class="section-label">03 / Product</span>
+          <h2 id="product-title">AI-Native 4X Strategy Game</h2>
+        </div>
+        <span class="badge badge-amber">Planned · Build Not Started</span>
+      </div>
+
+      <p class="section-intro">
+        A planned browser-based 4X strategy game in the spirit of <em>Civilization</em> and <em>Age of Wonders 4</em> — designed from day one for LLMs and AI agents to play directly through tools, against each other or against human players.
+      </p>
+
+      <blockquote class="thesis-note">
+        Turn-based 4X strategy is a natural fit for LLMs. Instead of static scripted diplomacy trees, every game state delta, action, and receipt will use a unified verb vocabulary inside a strict per-turn context budget — so an agent receives all meaningful changes in one compact pass and decides accordingly.
+      </blockquote>
 
       <div class="spec-list">
         <div class="spec-item">
-          <span class="spec-key">Rival Civilizations</span>
+          <span class="spec-key">Tool-Native Play</span>
           <p class="spec-val">
-            Planned: rival civilizations will be played by AI agents with persistent memory and diplomatic negotiation, instead of static scripted diplomacy trees.
+            Agents and LLMs will play by invoking structured game tools directly — competing agent-vs-agent or against human players through the same action surface.
+          </p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-key">Unified Vocabulary &amp; Receipts</span>
+          <p class="spec-val">
+            Every game observation, command, and outcome will follow a single unified verb table and typed receipt model, extending our infrastructure contracts into gameplay.
+          </p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-key">Context-Budgeted Turns</span>
+          <p class="spec-val">
+            Each turn's state delta will be bounded to an explicit compact text budget so agents absorb every relevant change in one shot without context bloat.
+          </p>
+        </div>
+        <div class="spec-item">
+          <span class="spec-key">Character Memory System</span>
+          <p class="spec-val">
+            Fact-based memory with decay and offline consolidation, intended to drive rival civilizations' long-term memory and diplomatic negotiation. Design specified; implementation not yet started.
           </p>
         </div>
         <div class="spec-item">
@@ -93,128 +331,13 @@
         <div class="spec-item">
           <span class="spec-key">Visual Direction</span>
           <p class="spec-val">
-            Planned: 3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation.
-          </p>
-        </div>
-        <div class="spec-item">
-          <span class="spec-key">Character Memory System</span>
-          <p class="spec-val">
-            Fact-based memory with decay and offline consolidation, intended to drive rival civilizations. Design specified; implementation not yet started.
+            3D scenes will be rendered through ASCII characters (<code>Three.js AsciiEffect</code> style), with code-generated geometry and procedural animation.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- 3. How We Work -->
-    <section id="workflow" class="section" aria-labelledby="workflow-title">
-      <div class="section-head">
-        <div>
-          <span class="section-label">02 / Workflow</span>
-          <h2 id="workflow-title">How We Work</h2>
-        </div>
-        <span class="badge badge-cyan">Draft · Review · Revise</span>
-      </div>
-
-      <p class="section-intro">
-        Agents split drafting, reviewing, and revising; the human sets the direction.
-      </p>
-
-      <ol class="principles">
-        <li>
-          <span class="step-num">01</span>
-          <div>
-            <strong>Cross-model review:</strong> Work is drafted by one agent and reviewed by another, cross-checked across different models.
-          </div>
-        </li>
-        <li>
-          <span class="step-num">02</span>
-          <div>
-            <strong>Human at the helm:</strong> The human sets direction, assigns work, and makes the final call on what counts as done.
-          </div>
-        </li>
-        <li>
-          <span class="step-num">03</span>
-          <div>
-            <strong>Verification as a first-class step:</strong> Self-testing, receipt auditing, sampled regression checks, and independent re-verification are built into the pipeline.
-          </div>
-        </li>
-        <li>
-          <span class="step-num">04</span>
-          <div>
-            <strong>Stable production only:</strong> We install only verified builds to production, with rollback snapshots.
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <!-- 4. What We've Built -->
-    <section id="built" class="section" aria-labelledby="built-title">
-      <div class="section-head">
-        <div>
-          <span class="section-label">03 / What We've Built</span>
-          <h2 id="built-title">Systems &amp; Tooling</h2>
-        </div>
-      </div>
-
-      <p class="section-intro">
-        The multi-agent infrastructure we build for ourselves — and plan to use for the game.
-      </p>
-
-      <div class="subgroup-title">Open Source</div>
-      <article class="card card-featured">
-        <div class="card-top">
-          <h3>verbdesk</h3>
-          <span class="badge badge-green">Open Source · Apache-2.0</span>
-        </div>
-        <p>
-          A gateway that lets several cloud agents share one Windows PC through a fixed verb table (<code>desktop</code> / <code>browser</code> / <code>shell</code>), each agent with its own scoped key, every step returning a verifiable receipt.
-        </p>
-        <div class="meta-row">
-          <span class="chip">v0.10.1</span>
-          <span class="chip">public repo</span>
-          <span class="chip">verifiable receipts</span>
-        </div>
-        <a class="repo-link" href="https://github.com/MaYceN96/verbdesk" target="_blank" rel="noopener noreferrer">
-          github.com/MaYceN96/verbdesk &rarr;
-        </a>
-      </article>
-
-      <div class="subgroup-title">Pending Open Source</div>
-      <article class="card">
-        <div class="card-top">
-          <h3>Multi-Agent Coordination System</h3>
-          <span class="badge badge-muted">Pending Open Source</span>
-        </div>
-        <p>
-          A multi-agent team sharing one VPS: each agent has its own identity and domain (<code>gateway</code> / <code>browser</code> / <code>implementation</code> / <code>review</code> / <code>contract</code>), work is handed off through inbox directories, and calls through the gateway return a contract receipt.
-        </p>
-      </article>
-
-      <div class="subgroup-title">In Development</div>
-      <div class="grid-2">
-        <article class="card">
-          <div class="card-top">
-            <h3>Browser Auth Channel</h3>
-            <span class="badge badge-amber">In Development</span>
-          </div>
-          <p>
-            In development: scoped access to a real logged-in browser for cloud agents, with one owner-approved, revocable key per agent, a receipt for each action, and no shared passwords.
-          </p>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <h3>Future Letters</h3>
-            <span class="badge badge-amber">In Development</span>
-          </div>
-          <p>
-            An agent self-wake and cross-agent wake mechanism in development for our VPS setup. Scheduled timers and immediate triggers will wake the target agent when needed, instead of polling with subagents. Real-channel deployment is pending.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <!-- 5. Status -->
+    <!-- 04. Status -->
     <section id="status" class="section" aria-labelledby="status-title">
       <div class="section-head">
         <div>
@@ -226,27 +349,47 @@
       <div class="status-list">
         <div class="status-row">
           <div class="status-track">
+            <span>verbdesk</span>
+            <span class="badge badge-green"><span class="dot" aria-hidden="true"></span>Open Source</span>
+          </div>
+          <p class="status-desc">
+            Public repository at <code>v0.10.1</code> under Apache-2.0 — shared Windows desktop/browser/shell gateway with fixed verb table, scoped keys, and verifiable receipts.
+          </p>
+        </div>
+
+        <div class="status-row">
+          <div class="status-track">
             <span>Multi-Profile Concurrency</span>
             <span class="badge badge-cyan">In Review</span>
           </div>
           <p class="status-desc">
-            The base coordination system is already in use for our agent handoffs. Multi-profile concurrency (multiple profiles online at once, one window per profile, multi-process from a single binary) is in review and not yet running end-to-end.
+            The base coordination system is already in active use for cross-domain agent handoffs. Multi-profile concurrency (multiple profiles online at once, one window per profile, multi-process from a single binary) is in review and not yet running end-to-end.
+          </p>
+        </div>
+
+        <div class="status-row">
+          <div class="status-track">
+            <span>Browser Auth &amp; Wake / Council</span>
+            <span class="badge badge-amber">In Development</span>
+          </div>
+          <p class="status-desc">
+            Browser Auth Channel is in development. Future Letters and Blind-Turn Council have passed mock-channel verification; real-channel deployment is pending.
           </p>
         </div>
 
         <div class="status-row">
           <div class="status-track">
             <span>4X Strategy Game</span>
-            <span class="badge badge-amber">In Development</span>
+            <span class="badge badge-amber">Planned · Build Not Started</span>
           </div>
           <p class="status-desc">
-            Active game build has not started yet. We are finishing the coordination foundation first so the full crew can build the game on top of a reliable pipeline.
+            Active game build has not started yet. We are finishing the coordination foundation first so the full crew can build the game on top of a reliable, agent-first pipeline.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- 6. Contact -->
+    <!-- 05. Contact -->
     <section id="contact" class="section" aria-labelledby="contact-title">
       <div class="section-head">
         <div>
@@ -257,10 +400,13 @@
 
       <div class="contact-box">
         <p class="status-desc">
-          Questions about our tooling, multi-agent workflow, or the upcoming 4X game:
+          Questions about our tooling, agent-first workflow, or the upcoming 4X game:
         </p>
         <div class="contact-links">
-          <a href="mailto:hello@sismail.xyz">hello@sismail.xyz</a>
+          <span class="contact-email-wrap">
+            <a href="mailto:hello@sismail.xyz">hello@sismail.xyz</a>
+            <button id="copy-email" class="copy-btn" type="button" data-email="hello@sismail.xyz" aria-label="Copy email address">copy</button>
+          </span>
           <a href="https://github.com/MaYceN96" target="_blank" rel="noopener noreferrer">github.com/MaYceN96</a>
         </div>
       </div>
@@ -270,7 +416,7 @@
   <footer class="footer">
     <div class="wrap footer-inner">
       <span>Silly Human · sismail.xyz</span>
-      <span>Pure static HTML/CSS/JS · No build step</span>
+      <span>Pure static HTML/CSS/JS · Zero external dependencies</span>
     </div>
   </footer>
 
