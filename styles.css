@@ -113,12 +113,18 @@ button {
   color: var(--accent);
 }
 
-.brand-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 10px rgba(86, 240, 159, 0.65);
+.brand-logo {
+  display: block;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 6px rgba(103, 212, 241, 0.45));
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.brand:hover .brand-logo {
+  transform: rotate(12deg) scale(1.06);
+  filter: drop-shadow(0 0 9px rgba(154, 215, 244, 0.72));
 }
 
 .nav {
@@ -164,10 +170,38 @@ button {
   margin-bottom: 14px;
 }
 
-.hero h1 {
+.hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   margin: 0 0 14px;
+}
+
+.hero-emblem {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 25%, rgba(103, 212, 241, 0.14), rgba(6, 9, 14, 0.96) 68%);
+  border: 1px solid rgba(154, 215, 244, 0.32);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.22),
+    0 0 20px rgba(103, 212, 241, 0.18);
+}
+
+.hero-emblem img {
+  display: block;
+  width: 34px;
+  height: 34px;
+}
+
+.hero h1 {
+  margin: 0;
   font-family: var(--mono);
-  font-size: clamp(2rem, 6vw, 3.1rem);
+  font-size: clamp(1.9rem, 6vw, 3.1rem);
   line-height: 1.1;
   letter-spacing: -0.025em;
   color: var(--text-strong);
@@ -956,6 +990,20 @@ code {
   .hero-kicker {
     font-size: 0.66rem;
     letter-spacing: 0.03em;
+  }
+
+  .hero-title-row {
+    gap: 10px;
+  }
+
+  .hero-emblem {
+    width: 40px;
+    height: 40px;
+  }
+
+  .hero-emblem img {
+    width: 28px;
+    height: 28px;
   }
 
   .btn {
